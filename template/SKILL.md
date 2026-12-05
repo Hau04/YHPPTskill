@@ -33,7 +33,7 @@ What the result looks like, in 2-3 lines, and which PowerPoint features it relie
 Folder: skills/<category>/<skill-name>/   (name above must equal the folder name)
   scripts/            script(s) + requirements.txt
   references/         longer docs, loaded only when needed
-  assets/             example_config.json, preview.png, templates
+  assets/             example_config.json, preview/ (slide images), templates
   tests/smoke_test.py builds a deck in a temp folder and checks it (exit 0 = pass)
 Then run: python scripts/build_catalog.py && python scripts/validate_skills.py
 See docs/authoring-guide.md

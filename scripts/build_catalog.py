@@ -26,11 +26,53 @@ def short(desc, limit=220):
     return desc if len(desc) <= limit else desc[: limit - 1].rsplit(" ", 1)[0] + "…"
 
 
+IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".gif", ".webp")
+
+
+def preview_images(skill):
+    """Slide images in assets/preview/ (sorted by file name, e.g. 1-cover.jpg, 2-...)."""
+    d = skill["dir"] / "assets" / "preview"
+    if not d.is_dir():
+        return []
+    return sorted(p for p in d.iterdir() if p.suffix.lower() in IMAGE_EXTS)
+
+
+def caption(path):
+    """'3-tilt-and-pop-out.jpg' -> '3 · Tilt and pop out'."""
+    num, _, rest = path.stem.partition("-")
+    words = rest.replace("-", " ").replace("_", " ").strip()
+    if not num.isdigit():
+        words, num = path.stem.replace("-", " ").replace("_", " "), ""
+    words = words[:1].upper() + words[1:]
+    return f"{num} · {words}" if num else words
+
+
 def preview_md(skill, prefix):
+    imgs = preview_images(skill)
+    if imgs:
+        return f"{len(imgs)} slides, see below"
     p = skill["dir"] / "assets" / "preview.png"
     if p.exists():
         return f"![{skill['name']}]({prefix}{skill['rel']}/assets/preview.png)"
     return ""
+
+
+def gallery_md(skill, prefix):
+    """One table row of clickable slide images with captions, or [] if the skill has no assets/preview/."""
+    imgs = preview_images(skill)
+    if not imgs:
+        return []
+    base = f"{prefix}{skill['rel']}/assets/preview/"
+    caps = [caption(p) for p in imgs]
+    cells = [f"[![{c}]({base}{p.name})]({base}{p.name})" for c, p in zip(caps, imgs)]
+    return [
+        f"**{skill['name']}**, slide by slide:",
+        "",
+        "| " + " | ".join(caps) + " |",
+        "|" + "---|" * len(imgs),
+        "| " + " | ".join(cells) + " |",
+        "",
+    ]
 
 
 def readme_catalog(cats, skills):
@@ -50,6 +92,8 @@ def readme_catalog(cats, skills):
         for s in items:
             lines.append(f"| [{s['name']}]({s['rel']}) | {short(s['description'])} | {preview_md(s, '')} |")
         lines.append("")
+        for s in items:
+            lines += gallery_md(s, "")
     lines.append(END)
     return "\n".join(lines)
 
@@ -67,6 +111,9 @@ def category_readme(c, items):
         lines += ["| Skill | What it does |", "|---|---|"]
         for s in items:
             lines.append(f"| [{s['name']}]({s['dir'].name}) | {short(s['description'], 400)} |")
+        lines.append("")
+        for s in items:
+            lines += gallery_md(dict(s, rel=s["dir"].name), "")
     else:
         lines.append("_No skills yet._ Start from [template/SKILL.md](../../template/SKILL.md) and see the [authoring guide](../../docs/authoring-guide.md).")
     lines.append("")
