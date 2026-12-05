@@ -1,26 +1,26 @@
 ---
-name: ppt-your-effect-name
-description: One or two sentences - what PowerPoint effect/deck this skill builds AND when the agent should use it (the words a user would say, e.g. "zoom transition", "typewriter text", "Morph timeline").
+name: ppt-your-skill-name
+description: What this skill builds or does to a PowerPoint deck AND when the agent should use it - include the words a user would say (e.g. "timeline slide", "turn my notes into slides", "brand colours").
 ---
 
-# Your Effect Name
+# Your Skill Name
 
-What the finished deck looks like, in 2-3 lines. Which PowerPoint features it relies on (Morph, 3-D Rotation, animations, ...).
+What the result looks like, in 2-3 lines, and which PowerPoint features it relies on.
 
 ## Requirements
 
-- Tools/packages the script needs (`pip install -r scripts/requirements.txt`).
-- Which apps play it correctly (PowerPoint 2019 / 365, WPS, ...).
+- Packages: `pip install -r scripts/requirements.txt`
+- Apps that show it correctly (PowerPoint 2019 / Microsoft 365, WPS, ...).
 
 ## Workflow
 
 1. Collect inputs from the user (list them; give defaults for "freestyle").
-2. Write the config (`assets/example_config.json` shows the format).
-3. Run `python scripts/<generator>.py --config ... --output ...`.
-4. Check the output (slide count, opens without repair prompt).
-5. Deliver the .pptx and tell the user how to play/edit it (F5, Change Picture, ...).
+2. Write the config (format: `assets/example_config.json`).
+3. Run `python scripts/<script>.py --config <config.json> --output <file.pptx>`.
+4. Check the output (slide count, opens without a repair prompt).
+5. Deliver the .pptx and tell the user how to view/edit it.
 
-## Config reference
+## Options
 
 | Key | Type | Default | Notes |
 |---|---|---|---|
@@ -30,11 +30,11 @@ What the finished deck looks like, in 2-3 lines. Which PowerPoint features it re
 - What it cannot do.
 
 <!--
-Folder layout:
-  skills/<name>/SKILL.md          this file (name must equal the folder name)
-  skills/<name>/scripts/          generator + requirements.txt
-  skills/<name>/references/       how the effect works (XML, manual steps) - loaded only when needed
-  skills/<name>/assets/           example config, preview images
-Then add "./skills/<name>" to .claude-plugin/marketplace.json and a row to the README catalog,
-and run: python scripts/validate_skills.py
+Folder: skills/<category>/<skill-name>/   (name above must equal the folder name)
+  scripts/            script(s) + requirements.txt
+  references/         longer docs, loaded only when needed
+  assets/             example_config.json, preview.png, templates
+  tests/smoke_test.py builds a deck in a temp folder and checks it (exit 0 = pass)
+Then run: python scripts/build_catalog.py && python scripts/validate_skills.py
+See docs/authoring-guide.md
 -->
