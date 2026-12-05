@@ -1,99 +1,87 @@
 #!/usr/bin/env python3
-"""Check every skill in skills/ follows the Agent Skills layout.
+"""Check that every skill follows the repo layout and the Agent Skills format.
 
-- skills/<name>/SKILL.md exists with YAML frontmatter
-- frontmatter `name` equals the folder name (lowercase, digits, hyphens, max 64)
-- `description` is present and at most 1024 characters
+Layout: skills/<category>/<skill-name>/SKILL.md, categories listed in skills/categories.json.
+
+Checks:
+- category folders are listed in skills/categories.json
+- SKILL.md exists with YAML frontmatter; `name` equals the folder name
+  (lowercase letters, digits, hyphens, max 64) and is unique in the repo
+- `description` present, max 1024 characters
 - relative links in SKILL.md point to existing files
-- every skill is listed in .claude-plugin/marketplace.json (and every listed path exists)
-- Python scripts compile
+- Python files compile
+- README catalog, category READMEs and marketplace.json are up to date (build_catalog.py --check)
 """
 
-import json
-import pathlib
 import py_compile
 import re
+import subprocess
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+from skilllib import NAME_RE, ROOT, SKILLS_DIR, find_skills, load_categories
+
 LINK_RE = re.compile(r"\]\(([^)#\s]+)(?:#[^)]*)?\)")
-
-
-def frontmatter(text):
-    if not text.startswith("---\n"):
-        return None
-    end = text.find("\n---", 4)
-    if end < 0:
-        return None
-    fields = {}
-    for line in text[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fields[k.strip()] = v.strip().strip('"').strip("'")
-    return fields
 
 
 def main():
     errors = []
-    skills_dir = ROOT / "skills"
-    skills = sorted(p for p in skills_dir.iterdir() if p.is_dir()) if skills_dir.exists() else []
-    if not skills:
-        errors.append("no skills found in skills/")
+    category_ids = {c["id"] for c in load_categories()}
 
-    for skill in skills:
-        rel = skill.relative_to(ROOT)
-        md = skill / "SKILL.md"
-        if not md.exists():
+    for p in SKILLS_DIR.iterdir():
+        if p.is_dir() and p.name not in category_ids:
+            errors.append(f"skills/{p.name}: unknown category (add it to skills/categories.json)")
+
+    skills = find_skills()
+    if not skills:
+        errors.append("no skills found under skills/<category>/")
+
+    seen = {}
+    for s in skills:
+        rel, d = s["rel"], s["dir"]
+        if not s["has_skill_md"]:
             errors.append(f"{rel}: missing SKILL.md")
             continue
-        text = md.read_text(encoding="utf-8")
-        fm = frontmatter(text)
+        fm = s["frontmatter"]
         if fm is None:
             errors.append(f"{rel}/SKILL.md: missing YAML frontmatter (--- ... ---)")
             continue
-        name, desc = fm.get("name", ""), fm.get("description", "")
-        if name != skill.name:
-            errors.append(f"{rel}/SKILL.md: name '{name}' must equal folder name '{skill.name}'")
+        name, desc = s["name"], s["description"]
+        if name != d.name:
+            errors.append(f"{rel}/SKILL.md: name '{name}' must equal the folder name '{d.name}'")
         if not NAME_RE.match(name) or len(name) > 64:
-            errors.append(f"{rel}/SKILL.md: name must be lowercase letters/digits/hyphens, max 64")
+            errors.append(f"{rel}/SKILL.md: name must be lowercase letters/digits/hyphens, max 64 chars")
+        if name in seen:
+            errors.append(f"{rel}: duplicate skill name '{name}' (also in {seen[name]})")
+        seen[name] = rel
         if not desc:
             errors.append(f"{rel}/SKILL.md: description is required")
         elif len(desc) > 1024:
             errors.append(f"{rel}/SKILL.md: description is {len(desc)} chars (max 1024)")
+        text = (d / "SKILL.md").read_text(encoding="utf-8")
         for target in LINK_RE.findall(text):
             if "://" in target or target.startswith("mailto:"):
                 continue
-            if not (skill / target).exists():
+            if not (d / target).exists():
                 errors.append(f"{rel}/SKILL.md: broken link -> {target}")
-        for py in skill.rglob("*.py"):
+        for py in d.rglob("*.py"):
             try:
-                py_compile.compile(str(py), doraise=True, cfile=None)
+                py_compile.compile(str(py), doraise=True)
             except py_compile.PyCompileError as e:
-                errors.append(f"{py.relative_to(ROOT)}: {e.msg}")
+                errors.append(f"{py.relative_to(ROOT).as_posix()}: {e.msg}")
 
-    mp = ROOT / ".claude-plugin" / "marketplace.json"
-    if mp.exists():
-        data = json.loads(mp.read_text(encoding="utf-8"))
-        listed = set()
-        for plugin in data.get("plugins", []):
-            for s in plugin.get("skills", []):
-                p = (ROOT / s).resolve()
-                listed.add(p)
-                if not (p / "SKILL.md").exists():
-                    errors.append(f"marketplace.json: {s} has no SKILL.md")
-        for skill in skills:
-            if skill.resolve() not in listed:
-                errors.append(f"marketplace.json: skills/{skill.name} is not listed in any plugin")
-    else:
-        errors.append(".claude-plugin/marketplace.json missing")
+    check = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "build_catalog.py"), "--check"],
+        capture_output=True, text=True,
+    )
+    if check.returncode != 0:
+        errors.append((check.stdout + check.stderr).strip())
 
     if errors:
         print("Skill validation FAILED:")
         for e in errors:
             print("  -", e)
         return 1
-    print(f"OK: {len(skills)} skill(s) valid: " + ", ".join(s.name for s in skills))
+    print(f"OK: {len(skills)} skill(s) valid: " + ", ".join(f"{s['category']}/{s['name']}" for s in skills))
     return 0
 
 

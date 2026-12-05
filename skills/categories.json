@@ -1,0 +1,37 @@
+[
+  {
+    "id": "animation",
+    "title": "Animation & Effects",
+    "description": "Morph transitions, 3D effects, entrance/exit animations and other motion built with native PowerPoint features."
+  },
+  {
+    "id": "design",
+    "title": "Design & Themes",
+    "description": "Visual style: themes, colour palettes, typography, brand kits, slide masters and ready-made templates."
+  },
+  {
+    "id": "layout",
+    "title": "Layout & Infographics",
+    "description": "Slide structures: grids, timelines, process flows, comparison layouts, diagrams and infographic patterns."
+  },
+  {
+    "id": "charts-data",
+    "title": "Charts & Data",
+    "description": "Turning numbers into slides: native charts, tables, dashboards and data-driven decks from CSV/Excel."
+  },
+  {
+    "id": "content",
+    "title": "Content & Storytelling",
+    "description": "What the deck says: outlines, documents/notes to slides, speaker notes, lesson and pitch structures."
+  },
+  {
+    "id": "media",
+    "title": "Media",
+    "description": "Images, icons, video, audio and background assets: inserting, cropping, generating and arranging them."
+  },
+  {
+    "id": "tools",
+    "title": "Tools & Automation",
+    "description": "Working on existing decks: editing, merging, converting, exporting, checking quality and accessibility."
+  }
+]

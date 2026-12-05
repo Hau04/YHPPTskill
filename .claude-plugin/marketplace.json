@@ -4,17 +4,26 @@
     "name": "Hau04"
   },
   "metadata": {
-    "description": "PowerPoint animation and slide-building skills for AI agents",
-    "version": "1.0.0"
+    "description": "PowerPoint skills for AI agents: animation, design, layout, charts, content, media and tools",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "ppt-animation-skills",
-      "description": "PowerPoint animation skills: native Morph and 3D effects generated as ready-to-present .pptx files",
+      "description": "Animation & Effects: Morph transitions, 3D effects, entrance/exit animations and other motion built with native PowerPoint features.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/ppt-3d-popout"
+        "./skills/animation/ppt-3d-popout"
+      ]
+    },
+    {
+      "name": "ppt-all-skills",
+      "description": "Every PowerPoint skill in this repository",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/animation/ppt-3d-popout"
       ]
     }
   ]
