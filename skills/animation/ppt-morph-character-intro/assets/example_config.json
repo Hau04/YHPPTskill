@@ -1,0 +1,43 @@
+{
+  "logo_text": "mochi pals",
+  "logo_image_path": null,
+  "logo_hex": "5B3A29",
+  "logo_outline_hex": "FFF7E8",
+  "brand_tag": "NEW SERIES",
+  "badge_hex": "E63946",
+  "highlight_text": "Meet the softest crew in town",
+  "highlight_hex": "FFD93D",
+  "body_text": "Four round little friends, each with a different mood. Open the box, find your favourite, and collect them all.",
+  "text_hex": "3D2B22",
+  "paper_hex": "F9F4EA",
+  "panel_hex": "F6B48A",
+  "ray_hex": "FFE3C7",
+  "background_path": null,
+  "minis": true,
+  "characters": [
+    {
+      "name": "Puff",
+      "color": "#F4EDE1",
+      "accent": "#E7B9A6",
+      "image_path": null
+    },
+    {
+      "name": "Berry",
+      "color": "#F6B9C9",
+      "accent": "#E8707F",
+      "image_path": null
+    },
+    {
+      "name": "Matcha",
+      "color": "#B9DDA6",
+      "accent": "#6FAE5B",
+      "image_path": null
+    },
+    {
+      "name": "Cocoa",
+      "color": "#B98B6E",
+      "accent": "#F2C14E",
+      "image_path": null
+    }
+  ]
+}

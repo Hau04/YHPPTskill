@@ -14,7 +14,8 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/animation/ppt-3d-popout"
+        "./skills/animation/ppt-3d-popout",
+        "./skills/animation/ppt-morph-character-intro"
       ]
     },
     {
@@ -23,7 +24,8 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/animation/ppt-3d-popout"
+        "./skills/animation/ppt-3d-popout",
+        "./skills/animation/ppt-morph-character-intro"
       ]
     }
   ]
