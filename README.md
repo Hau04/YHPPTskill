@@ -75,32 +75,6 @@ Zip one skill folder (e.g. `skills/animation/ppt-3d-popout`) and upload it under
 
 Agents that support Agent Skills can load any skill folder. For chat tools without skill support (Gemini, ChatGPT, ...), attach the skill's `SKILL.md` and its `scripts/` files and ask it to follow the instructions.
 
-### Run a skill's script yourself
-
-```bash
-pip install -r skills/animation/ppt-3d-popout/scripts/requirements.txt
-python skills/animation/ppt-3d-popout/scripts/generate_3d_popout_pptx.py --output out/demo.pptx
-```
-
-## Repository layout
-
-```text
-skills/
-  categories.json                 category list (id, title, description)
-  <category>/                     animation, design, layout, charts-data, content, media, tools
-    README.md                     generated list of the category's skills
-    <skill-name>/
-      SKILL.md                    instructions + frontmatter (name, description)
-      scripts/                    generator/helper scripts + requirements.txt
-      references/                 deeper docs loaded only when needed (XML, manual steps)
-      assets/                     example configs, templates, preview.png
-      tests/smoke_test.py         quick check run by CI
-template/                         copy this to start a new skill
-docs/authoring-guide.md           conventions for writing PPT skills
-scripts/                          validate_skills.py, build_catalog.py, run_skill_tests.py, install_requirements.py
-.claude-plugin/marketplace.json   Claude Code marketplace (generated: one plugin per category + ppt-all-skills)
-```
-
 ## Add a skill
 
 1. Pick a category from [skills/categories.json](skills/categories.json), or add a new one there.
