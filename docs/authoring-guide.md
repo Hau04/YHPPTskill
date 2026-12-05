@@ -51,7 +51,7 @@ If a skill fits two categories, choose the one that matches what a user would as
 
 - `tests/smoke_test.py` must build at least one deck in a temp folder and check it. At a minimum: a valid zip, XML that parses, the expected slide count, and the skill's key feature (e.g. a Morph transition) present. CI runs it with the skill folder as the working directory.
 - Before publishing, open the output once in real PowerPoint: no repair prompt, and the slides look right.
-- `assets/preview.png` (about 1450×270, 3 slides side by side) appears in the catalog. Export slides from PowerPoint rather than drawing a mock-up.
+- Previews appear in the catalog. Best: `assets/preview/` with one image per slide, named in order (`1-cover.jpg`, `2-flat-window.jpg`, ...; the name becomes the caption, about 960×540 JPG each). Or a single `assets/preview.png`. Export slides from PowerPoint rather than drawing a mock-up.
 
 ## Before you push
 
