@@ -1,0 +1,35 @@
+{
+  "deck_title": "NEXUS SQUAD",
+  "finale_subtitle": "3D PERSPECTIVE MORPH SHOWCASE",
+  "finale_note": "Right-click any character -> Change Picture to swap in your own transparent PNGs!",
+  "background_path": null,
+  "characters": [
+    {
+      "name": "NOVA",
+      "role": "TECH LEAD",
+      "tagline": "SYSTEM ARCHITECT & CORE ENGINEER",
+      "bio": "Master of distributed systems and real-time 3D interfaces. Calm under pressure, Nova turns complex architecture into seamless experiences.",
+      "primary_hex": "#2563EB",
+      "accent_hex": "38BDF8",
+      "image_path": null
+    },
+    {
+      "name": "KAI",
+      "role": "STRATEGIST",
+      "tagline": "TACTICAL PLANNING & ANALYTICS",
+      "bio": "Always three steps ahead. Kai reads data patterns like an open book and orchestrates high-impact product launches with precision.",
+      "primary_hex": "#7C3AED",
+      "accent_hex": "E879F9",
+      "image_path": null
+    },
+    {
+      "name": "ARIA",
+      "role": "CREATIVE DIRECTOR",
+      "tagline": "VISUAL DESIGN & MOTION CRAFT",
+      "bio": "Blends bold typography, 3D depth, and fluid motion into unforgettable visual stories that captivate every audience.",
+      "primary_hex": "#059669",
+      "accent_hex": "34D399",
+      "image_path": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate skill layout
+        run: python scripts/validate_skills.py
+      - name: Install generator requirements
+        run: pip install -r skills/ppt-3d-popout/scripts/requirements.txt
+      - name: Build sample decks (ppt-3d-popout)
+        run: |
+          python skills/ppt-3d-popout/scripts/generate_3d_popout_pptx.py --output out/demo.pptx
+          python skills/ppt-3d-popout/scripts/generate_3d_popout_pptx.py --config skills/ppt-3d-popout/assets/example_config.json --output out/example.pptx
+      - name: Check decks are well-formed
+        run: |
+          python - <<'EOF'
+          import re, zipfile, xml.etree.ElementTree as ET
+          for f in ["out/demo.pptx", "out/example.pptx"]:
+              z = zipfile.ZipFile(f)
+              assert z.testzip() is None, f
+              for n in z.namelist():
+                  if n.endswith((".xml", ".rels")):
+                      ET.fromstring(z.read(n))
+                  if n.endswith(".png"):
+                      assert z.read(n)[:8] == b"\x89PNG\r\n\x1a\n", n
+              slides = [n for n in z.namelist() if re.match(r"ppt/slides/slide\d+\.xml$", n)]
+              assert len(slides) == 5, (f, len(slides))
+              assert not any(b'spcBef="' in z.read(s) for s in slides), "invalid spcBef attribute"
+              print(f, "OK", len(slides), "slides")
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sample-decks
+          path: out/*.pptx

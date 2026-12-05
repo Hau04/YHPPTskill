@@ -1,0 +1,21 @@
+{
+  "name": "yhpptskill",
+  "owner": {
+    "name": "Hau04"
+  },
+  "metadata": {
+    "description": "PowerPoint animation and slide-building skills for AI agents",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ppt-animation-skills",
+      "description": "PowerPoint animation skills: native Morph and 3D effects generated as ready-to-present .pptx files",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ppt-3d-popout"
+      ]
+    }
+  ]
+}
