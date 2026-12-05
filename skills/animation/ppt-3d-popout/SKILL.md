@@ -9,9 +9,9 @@ Builds a self-contained 16:9 `.pptx` with **native** PowerPoint effects (no vide
 
 - **3D perspective tilt** on the "stage" (a picture of a PowerPoint window), Y rotation 290°, perspective 60°.
 - **Morph transitions** (`byObject`) wired with `!!` names, so the stage, characters and info card glide between slides.
-- Slide 1: flat window with all characters → one slide per character popping out (left/right alternating) with an info card → finale with everyone.
+- **Cover slide first (required, free design)** → flat window with all characters → one slide per character popping out (left/right alternating) with an info card → finale with everyone.
 
-Slides = number of characters + 2.
+The script makes characters + 2 slides; with the cover the finished deck has **characters + 3**.
 
 ## Requirements
 
@@ -35,11 +35,16 @@ Slides = number of characters + 2.
    python scripts/generate_3d_popout_pptx.py --output out/demo.pptx
    ```
 
-4. **Check the result** before handing it over:
-   - The script prints `Created <file> (<bytes>, <n> slides)`; slide count must be characters + 2.
+4. **Add a cover slide as the first page (required).** The script does not make it; the design is flexible:
+   - e.g. the background image full-bleed with the deck title, a logo, or the user's own cover.
+   - Insert it before the flat-window slide (PowerPoint, or python-pptx by moving the new slide's id to the top of `sldIdLst`). The cover needs no transition.
+   - Nice option (as in the preview): put the same stage picture on the cover, zoomed in so only the background shows, name it `!!ui_frame`, and set Morph on the flat-window slide - the window then zooms out on the first click.
+
+5. **Check the result** before handing it over:
+   - The script prints `Created <file> (<bytes>, <n> slides)`; that count must be characters + 2, and characters + 3 after adding the cover.
    - If PowerPoint is available (Windows), open it once and confirm there is no "repair" prompt; optionally export slide PNGs to look at them.
 
-5. **Deliver** the `.pptx` and tell the user:
+6. **Deliver** the `.pptx` and tell the user:
    - Press **F5** to see the animation (Morph only runs in Slide Show).
    - To swap a character later: right-click it → **Change Picture → From a File**. Do not rename shapes starting with `!!` or Morph matching breaks.
 
