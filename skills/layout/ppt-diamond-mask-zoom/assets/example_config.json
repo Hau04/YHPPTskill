@@ -1,0 +1,25 @@
+{
+  "accent_hex": "2F6B4F",
+  "mask_transparency": 0.2,
+  "zoom_percent": 112,
+  "zoom_duration_sec": 10,
+  "slides": [
+    {
+      "title": "Misty Highlands",
+      "label": "NATURE · 01",
+      "subtitle": "Where quiet ridges fade into the morning haze",
+      "body": "Layer after layer, the hills soften into the mist until only their outlines remain.",
+      "image_path": null,
+      "side": "right"
+    },
+    {
+      "title": "雾中山谷",
+      "label": "NATURE · 02",
+      "subtitle": "一张照片，一段文字，就够了",
+      "body": "菱形窗口留住画面的清晰，磨砂遮罩让文字更好读。把 image_path 换成你自己的照片即可。",
+      "image_path": null,
+      "side": "left",
+      "accent_hex": "4B6A88"
+    }
+  ]
+}

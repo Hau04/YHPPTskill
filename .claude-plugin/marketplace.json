@@ -19,13 +19,23 @@
       ]
     },
     {
+      "name": "ppt-layout-skills",
+      "description": "Layout & Infographics: Slide structures: grids, timelines, process flows, comparison layouts, diagrams and infographic patterns.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/layout/ppt-diamond-mask-zoom"
+      ]
+    },
+    {
       "name": "ppt-all-skills",
       "description": "Every PowerPoint skill in this repository",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/animation/ppt-3d-popout",
-        "./skills/animation/ppt-morph-character-intro"
+        "./skills/animation/ppt-morph-character-intro",
+        "./skills/layout/ppt-diamond-mask-zoom"
       ]
     }
   ]
