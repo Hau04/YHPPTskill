@@ -1,0 +1,20 @@
+{
+  "title": "Coastal Road Trip",
+  "en_subtitle": "FIVE STOPS  ·  ONE WEEKEND",
+  "subtitle": "A photo diary from the long weekend",
+  "title_hex": "FACC15",
+  "card_width": 0.7,
+  "band_center": 0.24,
+  "band_edge": 0.13,
+  "glow_pt": 30,
+  "morph_sec": 1.2,
+  "auto_advance_sec": null,
+  "caption": "Replace image_path with your own photo (null = generated placeholder).",
+  "photos": [
+    {"image_path": null, "caption": "Day 1 · Morning mist over the hill farms."},
+    {"image_path": null, "caption": "Day 1 · Lunch stop at the quiet bay."},
+    {"image_path": null, "caption": "Day 2 · Sunrise above the clouds."},
+    {"image_path": null, "caption": "Day 2 · City lights on the way home."},
+    {"image_path": null}
+  ]
+}
