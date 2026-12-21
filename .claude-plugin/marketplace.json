@@ -26,7 +26,8 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/layout/ppt-diamond-mask-zoom"
+        "./skills/layout/ppt-diamond-mask-zoom",
+        "./skills/layout/ppt-rotating-wheel-toc"
       ]
     },
     {
@@ -39,7 +40,8 @@
         "./skills/animation/ppt-glass-slide-reveal",
         "./skills/animation/ppt-morph-character-intro",
         "./skills/animation/ppt-panoramic-carousel",
-        "./skills/layout/ppt-diamond-mask-zoom"
+        "./skills/layout/ppt-diamond-mask-zoom",
+        "./skills/layout/ppt-rotating-wheel-toc"
       ]
     }
   ]

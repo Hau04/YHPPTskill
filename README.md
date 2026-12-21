@@ -57,12 +57,19 @@ Slide structures: grids, timelines, process flows, comparison layouts, diagrams 
 | Skill | What it does | Preview |
 |---|---|---|
 | [ppt-diamond-mask-zoom](skills/layout/ppt-diamond-mask-zoom) | Generate PowerPoint (.pptx) "one photo + one paragraph" slides with a frosted diamond-window mask - a full-bleed photo under a 20%-transparent off-white overlay with 6 staggered 45° diamond cut-outs that show the photo… | 2 slides, see below |
+| [ppt-rotating-wheel-toc](skills/layout/ppt-rotating-wheel-toc) | Generate a PowerPoint (.pptx) rotating wheel table of contents (旋转转盘目录动画 / 目录页) with native Morph (平滑) - a half wheel rises from the bottom of a dimmed photo backdrop with a frosted "Contents" hub, two photo rings and… | 3 slides, see below |
 
 **ppt-diamond-mask-zoom**, slide by slide:
 
 | 1 · Windows right | 2 · Windows left |
 |---|---|
 | [![1 · Windows right](skills/layout/ppt-diamond-mask-zoom/assets/preview/1-windows-right.jpg)](skills/layout/ppt-diamond-mask-zoom/assets/preview/1-windows-right.jpg) | [![2 · Windows left](skills/layout/ppt-diamond-mask-zoom/assets/preview/2-windows-left.jpg)](skills/layout/ppt-diamond-mask-zoom/assets/preview/2-windows-left.jpg) |
+
+**ppt-rotating-wheel-toc**, slide by slide:
+
+| 1 · Closed hub | 2 · Wheel opens | 3 · Dial turns to section |
+|---|---|---|
+| [![1 · Closed hub](skills/layout/ppt-rotating-wheel-toc/assets/preview/1-closed-hub.jpg)](skills/layout/ppt-rotating-wheel-toc/assets/preview/1-closed-hub.jpg) | [![2 · Wheel opens](skills/layout/ppt-rotating-wheel-toc/assets/preview/2-wheel-opens.jpg)](skills/layout/ppt-rotating-wheel-toc/assets/preview/2-wheel-opens.jpg) | [![3 · Dial turns to section](skills/layout/ppt-rotating-wheel-toc/assets/preview/3-dial-turns-to-section.jpg)](skills/layout/ppt-rotating-wheel-toc/assets/preview/3-dial-turns-to-section.jpg) |
 
 ### [Charts & Data](skills/charts-data)
 
