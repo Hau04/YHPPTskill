@@ -19,6 +19,7 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | [ppt-glass-slide-reveal](skills/animation/ppt-glass-slide-reveal) | Generate a PowerPoint (.pptx) cinematic "glass slide" colour reveal (高级丝滑的玻璃滑动效果) with native Morph (平滑) - a blurred black-and-white photo behind black cinema bars, then one click slides a slanted glass lens… | 3 slides, see below |
 | [ppt-morph-character-intro](skills/animation/ppt-morph-character-intro) | Generate a 2-slide PowerPoint (.pptx) opener with one Morph (平滑) click - slide 1 shows only a big centred logo, slide 2 reveals a collage where the logo glides to the top-left, a torn-paper sunburst panel slides in, a… | 2 slides, see below |
 | [ppt-panoramic-carousel](skills/animation/ppt-panoramic-carousel) | Generate a PowerPoint (.pptx) curved panoramic photo carousel (PPT图片太多？这样轮播太高级了 / 弧形全景轮播) with native Morph (平滑) - black top and bottom frames with a concave curve and a soft white glow turn the slide into a curved… | 3 slides, see below |
+| [ppt-vertical-scroll-gallery](skills/animation/ppt-vertical-scroll-gallery) | Generate a PowerPoint (.pptx) vertical-scroll photo and text gallery (动态图文逐个滑入出场 / 元素向上平滑移动) with native Morph (平滑) - one slide per item (3-8); on each click the text block scrolls up and out while the next one rises… | 3 slides, see below |
 
 **ppt-3d-popout**, slide by slide:
 
@@ -43,6 +44,12 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | 1 · Curved screen | 2 · Glide to next photo | 3 · Last photo |
 |---|---|---|
 | [![1 · Curved screen](skills/animation/ppt-panoramic-carousel/assets/preview/1-curved-screen.jpg)](skills/animation/ppt-panoramic-carousel/assets/preview/1-curved-screen.jpg) | [![2 · Glide to next photo](skills/animation/ppt-panoramic-carousel/assets/preview/2-glide-to-next-photo.jpg)](skills/animation/ppt-panoramic-carousel/assets/preview/2-glide-to-next-photo.jpg) | [![3 · Last photo](skills/animation/ppt-panoramic-carousel/assets/preview/3-last-photo.jpg)](skills/animation/ppt-panoramic-carousel/assets/preview/3-last-photo.jpg) |
+
+**ppt-vertical-scroll-gallery**, slide by slide:
+
+| 1 · First item | 2 · Scrolled to third item | 3 · Built in demo |
+|---|---|---|
+| [![1 · First item](skills/animation/ppt-vertical-scroll-gallery/assets/preview/1-first-item.jpg)](skills/animation/ppt-vertical-scroll-gallery/assets/preview/1-first-item.jpg) | [![2 · Scrolled to third item](skills/animation/ppt-vertical-scroll-gallery/assets/preview/2-scrolled-to-third-item.jpg)](skills/animation/ppt-vertical-scroll-gallery/assets/preview/2-scrolled-to-third-item.jpg) | [![3 · Built in demo](skills/animation/ppt-vertical-scroll-gallery/assets/preview/3-built-in-demo.jpg)](skills/animation/ppt-vertical-scroll-gallery/assets/preview/3-built-in-demo.jpg) |
 
 ### [Design & Themes](skills/design)
 

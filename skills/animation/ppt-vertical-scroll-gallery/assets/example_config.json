@@ -1,0 +1,20 @@
+{
+  "accent_hex": "34D399",
+  "marker": "diamond",
+  "bg_blur": 6,
+  "bg_brightness": 0.8,
+  "scrim": 0.85,
+  "reflection": true,
+  "counter": true,
+  "morph_sec": 1.2,
+  "auto_advance_sec": null,
+  "items": [
+    {"title": "Launch Day", "subtitle": "From prototype to shelf in 90 days",
+     "body": "Replace image_path with your own photo; null gives a generated placeholder.",
+     "tags": ["Phase 1", "March"], "image_path": null},
+    {"title": "First 1,000 Users", "subtitle": "What they loved, what they missed",
+     "body": "Short body text works best: two or three lines.", "tags": ["Phase 2"], "image_path": null},
+    {"title": "Going Global", "subtitle": "Three new markets", "body": "",
+     "tags": ["Phase 3", "Q3", "EU + SEA"], "image_path": null}
+  ]
+}
