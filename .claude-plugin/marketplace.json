@@ -17,7 +17,8 @@
         "./skills/animation/ppt-3d-popout",
         "./skills/animation/ppt-glass-slide-reveal",
         "./skills/animation/ppt-morph-character-intro",
-        "./skills/animation/ppt-panoramic-carousel"
+        "./skills/animation/ppt-panoramic-carousel",
+        "./skills/animation/ppt-vertical-scroll-gallery"
       ]
     },
     {
@@ -40,6 +41,7 @@
         "./skills/animation/ppt-glass-slide-reveal",
         "./skills/animation/ppt-morph-character-intro",
         "./skills/animation/ppt-panoramic-carousel",
+        "./skills/animation/ppt-vertical-scroll-gallery",
         "./skills/layout/ppt-diamond-mask-zoom",
         "./skills/layout/ppt-rotating-wheel-toc"
       ]
