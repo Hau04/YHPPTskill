@@ -1,0 +1,24 @@
+{
+  "header": "OUR VALUES",
+  "title": "What We Stand For",
+  "bg_hex": "E8EEF5",
+  "base_hex": "1E3A5F",
+  "card_hexes": null,
+  "accent_hex": null,
+  "strip_width": 0.075,
+  "corner": 0.16,
+  "title_motion": "fade",
+  "end_with_overview": true,
+  "morph_sec": 1.0,
+  "auto_advance_sec": null,
+  "cards": [
+    {"title": "Customers First", "subtitle": "WHY WE EXIST",
+     "bullets": ["Every decision starts with the people we serve.", "We measure success by their success."]},
+    {"title": "Own It", "subtitle": "RESPONSIBILITY",
+     "bullets": ["If you see a problem, you own the next step.", "No hand-offs without a clear owner."]},
+    {"title": "Keep It Simple", "subtitle": "CLARITY",
+     "bullets": ["Fewer features, done well.", "Plain words in every document.", "One page is better than ten."]},
+    {"title": "Learn Fast", "subtitle": "GROWTH",
+     "bullets": ["Small experiments, honest reviews.", "Mistakes are fine; repeating them is not."], "image_path": null}
+  ]
+}
