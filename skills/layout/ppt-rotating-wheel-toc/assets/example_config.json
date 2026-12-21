@@ -1,0 +1,18 @@
+{
+  "hub_title": "Agenda",
+  "hub_subtitle": "Q3 REVIEW",
+  "image_path": null,
+  "accent_hex": "38BDF8",
+  "shade": 0.45,
+  "sector_alpha": 0.16,
+  "focus_slides": true,
+  "spin_deg": 90,
+  "morph_sec": 1.6,
+  "auto_advance_sec": null,
+  "sections": [
+    {"title": "Highlights", "desc": "What went well this quarter"},
+    {"title": "Numbers", "desc": "Sales, costs and growth"},
+    {"title": "Risks", "desc": "What could slow us down"},
+    {"title": "Next Quarter", "desc": "Goals and owners"}
+  ]
+}
