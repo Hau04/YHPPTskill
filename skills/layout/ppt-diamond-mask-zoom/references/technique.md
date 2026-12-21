@@ -7,7 +7,6 @@
 | 2 | `Background Photo` | Full-bleed picture, 16:9 centre crop, JPEG ≤ 1920 px |
 | 3 | `Frosted Mask` | One freeform: slide rectangle + 6 diamond sub-paths, solid fill `mask_hex`, alpha = 1 − `mask_transparency` |
 | 10–15 | `Window Border n` | Diamond outlines (white, `window_border_pt`), no fill |
-| 19 | `Accent Diamond` | Small outline in `accent_hex`, next to the windows on the text side |
 | 20–24 | Label, Title, Accent Rule, Subtitle, Body | Text on the opposite side |
 
 ## Why the holes work

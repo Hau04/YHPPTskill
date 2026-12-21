@@ -222,9 +222,6 @@ def slide_xml(s, side, rid, first):
     if s["window_border_pt"]:
         for k, (cx, cy) in enumerate(centres):
             shapes.append(outline_xml(10 + k, f"Window Border {k + 1}", cx, cy, R, "FFFFFF", s["window_border_pt"] * 12700))
-    # small accent diamond outline at the open corner of the cluster
-    ax = centres[0][0] - (R + GAP / SQRT2) * (1 if side == "right" else -1)
-    shapes.append(outline_xml(19, "Accent Diamond", ax, centres[0][1], R * 0.32, acc, 19050, 80000))
     rule_x = tx if side == "right" else tx + tw - 640000
     shapes += [
         text_xml(20, "Label", tx, 1450000, tw, 380000, s["label"], 1200, acc, bold=1, spc=300, align=align),

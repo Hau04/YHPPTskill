@@ -9,7 +9,7 @@ Builds a self-contained 16:9 `.pptx`, one slide per photo, using only **native**
 
 - **Photo** (full-bleed, centre-cropped to 16:9) at the bottom with a **Grow/Shrink** emphasis effect, *With Previous*, so it slowly zooms in as soon as the slide appears.
 - **Frosted mask:** one freeform shape (`custGeom`) covering the whole slide, filled off-white at 20% transparency, with **6 diamond holes** on one side. The photo shows sharp through the holes and soft through the mask.
-- Thin white outlines around each window and a small accent diamond outline.
+- Thin white outlines around each window.
 - **Text** on the other side: small spaced-out label, big title (font size fitted to one line), short accent line, subtitle and body paragraph. All text is editable.
 - Slides after the first get a Fade transition. `side` alternates right/left unless set.
 
@@ -53,7 +53,7 @@ Builds a self-contained 16:9 `.pptx`, one slide per photo, using only **native**
 | `image_path` | null | Photo; null = generated misty-ridge demo photo |
 | `side` | alternate | `right` = windows right, text left; `left` = mirrored |
 | `mask_hex` / `mask_transparency` | `FFFFFF` / `0.20` | Overlay colour and transparency (0–0.99) |
-| `accent_hex` / `text_hex` | `2F6B4F` / `1F2937` | Label, rule and accent diamond / title and body |
+| `accent_hex` / `text_hex` | `2F6B4F` / `1F2937` | Label and accent rule / title and body |
 | `window_border_pt` | `1.75` | White outline around each window, 0 = none |
 | `zoom_percent` | `112` | 100–200; 100 = no zoom |
 | `zoom_duration_sec` | `10` | 0.5–60 |
