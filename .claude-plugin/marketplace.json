@@ -15,6 +15,7 @@
       "strict": false,
       "skills": [
         "./skills/animation/ppt-3d-popout",
+        "./skills/animation/ppt-glass-slide-reveal",
         "./skills/animation/ppt-morph-character-intro"
       ]
     },
@@ -34,6 +35,7 @@
       "strict": false,
       "skills": [
         "./skills/animation/ppt-3d-popout",
+        "./skills/animation/ppt-glass-slide-reveal",
         "./skills/animation/ppt-morph-character-intro",
         "./skills/layout/ppt-diamond-mask-zoom"
       ]
