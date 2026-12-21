@@ -7,6 +7,7 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | Skill | What it does |
 |---|---|
 | [ppt-3d-popout](ppt-3d-popout) | Generate a PowerPoint (.pptx) deck with the viral "3D pop-out" effect - a PowerPoint-window stage that tilts back in 3D perspective while characters pop out of it, one per slide, with native Morph (平滑) transitions. Use when the user asks for a 3D pop-out PPT, a Morph character/team showcase, a tilting-stage slide deck, or wants to recreate this animation from a video. |
+| [ppt-glass-slide-reveal](ppt-glass-slide-reveal) | Generate a PowerPoint (.pptx) cinematic "glass slide" colour reveal (高级丝滑的玻璃滑动效果) with native Morph (平滑) - a blurred black-and-white photo behind black cinema bars, then one click slides a slanted glass lens (parallelogram) over the subject that shows the same photo sharp and in full colour, exactly aligned with the photo behind it, while the title, subtitle pill, body text and tags slide in… |
 | [ppt-morph-character-intro](ppt-morph-character-intro) | Generate a 2-slide PowerPoint (.pptx) opener with one Morph (平滑) click - slide 1 shows only a big centred logo, slide 2 reveals a collage where the logo glides to the top-left, a torn-paper sunburst panel slides in, a badge, yellow highlight strip and intro text enter on the left, and 1-4 characters (plus small floating copies) fan up from the bottom. Use when the user asks for a Morph… |
 
 **ppt-3d-popout**, slide by slide:
@@ -14,6 +15,12 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | 1 · Cover | 2 · Flat window | 3 · Tilt and pop out | 4 · Next pop out | 5 · Finale |
 |---|---|---|---|---|
 | [![1 · Cover](ppt-3d-popout/assets/preview/1-cover.jpg)](ppt-3d-popout/assets/preview/1-cover.jpg) | [![2 · Flat window](ppt-3d-popout/assets/preview/2-flat-window.jpg)](ppt-3d-popout/assets/preview/2-flat-window.jpg) | [![3 · Tilt and pop out](ppt-3d-popout/assets/preview/3-tilt-and-pop-out.jpg)](ppt-3d-popout/assets/preview/3-tilt-and-pop-out.jpg) | [![4 · Next pop out](ppt-3d-popout/assets/preview/4-next-pop-out.jpg)](ppt-3d-popout/assets/preview/4-next-pop-out.jpg) | [![5 · Finale](ppt-3d-popout/assets/preview/5-finale.jpg)](ppt-3d-popout/assets/preview/5-finale.jpg) |
+
+**ppt-glass-slide-reveal**, slide by slide:
+
+| 1 · Black and white | 2 · Glass reveal | 3 · Reveal from left |
+|---|---|---|
+| [![1 · Black and white](ppt-glass-slide-reveal/assets/preview/1-black-and-white.jpg)](ppt-glass-slide-reveal/assets/preview/1-black-and-white.jpg) | [![2 · Glass reveal](ppt-glass-slide-reveal/assets/preview/2-glass-reveal.jpg)](ppt-glass-slide-reveal/assets/preview/2-glass-reveal.jpg) | [![3 · Reveal from left](ppt-glass-slide-reveal/assets/preview/3-reveal-from-left.jpg)](ppt-glass-slide-reveal/assets/preview/3-reveal-from-left.jpg) |
 
 **ppt-morph-character-intro**, slide by slide:
 

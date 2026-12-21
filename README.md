@@ -16,6 +16,7 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | Skill | What it does | Preview |
 |---|---|---|
 | [ppt-3d-popout](skills/animation/ppt-3d-popout) | Generate a PowerPoint (.pptx) deck with the viral "3D pop-out" effect - a PowerPoint-window stage that tilts back in 3D perspective while characters pop out of it, one per slide, with native Morph (平滑) transitions. Use… | 5 slides, see below |
+| [ppt-glass-slide-reveal](skills/animation/ppt-glass-slide-reveal) | Generate a PowerPoint (.pptx) cinematic "glass slide" colour reveal (高级丝滑的玻璃滑动效果) with native Morph (平滑) - a blurred black-and-white photo behind black cinema bars, then one click slides a slanted glass lens… | 3 slides, see below |
 | [ppt-morph-character-intro](skills/animation/ppt-morph-character-intro) | Generate a 2-slide PowerPoint (.pptx) opener with one Morph (平滑) click - slide 1 shows only a big centred logo, slide 2 reveals a collage where the logo glides to the top-left, a torn-paper sunburst panel slides in, a… | 2 slides, see below |
 
 **ppt-3d-popout**, slide by slide:
@@ -23,6 +24,12 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | 1 · Cover | 2 · Flat window | 3 · Tilt and pop out | 4 · Next pop out | 5 · Finale |
 |---|---|---|---|---|
 | [![1 · Cover](skills/animation/ppt-3d-popout/assets/preview/1-cover.jpg)](skills/animation/ppt-3d-popout/assets/preview/1-cover.jpg) | [![2 · Flat window](skills/animation/ppt-3d-popout/assets/preview/2-flat-window.jpg)](skills/animation/ppt-3d-popout/assets/preview/2-flat-window.jpg) | [![3 · Tilt and pop out](skills/animation/ppt-3d-popout/assets/preview/3-tilt-and-pop-out.jpg)](skills/animation/ppt-3d-popout/assets/preview/3-tilt-and-pop-out.jpg) | [![4 · Next pop out](skills/animation/ppt-3d-popout/assets/preview/4-next-pop-out.jpg)](skills/animation/ppt-3d-popout/assets/preview/4-next-pop-out.jpg) | [![5 · Finale](skills/animation/ppt-3d-popout/assets/preview/5-finale.jpg)](skills/animation/ppt-3d-popout/assets/preview/5-finale.jpg) |
+
+**ppt-glass-slide-reveal**, slide by slide:
+
+| 1 · Black and white | 2 · Glass reveal | 3 · Reveal from left |
+|---|---|---|
+| [![1 · Black and white](skills/animation/ppt-glass-slide-reveal/assets/preview/1-black-and-white.jpg)](skills/animation/ppt-glass-slide-reveal/assets/preview/1-black-and-white.jpg) | [![2 · Glass reveal](skills/animation/ppt-glass-slide-reveal/assets/preview/2-glass-reveal.jpg)](skills/animation/ppt-glass-slide-reveal/assets/preview/2-glass-reveal.jpg) | [![3 · Reveal from left](skills/animation/ppt-glass-slide-reveal/assets/preview/3-reveal-from-left.jpg)](skills/animation/ppt-glass-slide-reveal/assets/preview/3-reveal-from-left.jpg) |
 
 **ppt-morph-character-intro**, slide by slide:
 

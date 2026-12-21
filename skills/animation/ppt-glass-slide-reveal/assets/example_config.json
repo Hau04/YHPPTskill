@@ -1,0 +1,24 @@
+{
+  "tags": ["Presenter: Your Name", "2026.12"],
+  "accent_hex": "FACC15",
+  "morph_sec": 1.6,
+  "scenes": [
+    {
+      "title": "Golden Fields",
+      "subtitle": "Where the harvest meets the hills",
+      "body": "Late light rolls across the terraces and turns every stalk to gold.",
+      "image_path": null,
+      "lens_center": 0.72,
+      "enter_from": "right"
+    },
+    {
+      "title": "稻香人家",
+      "subtitle": "一块玻璃，把颜色带回画面",
+      "body": "把 image_path 换成你自己的照片，lens_center 对准主体即可。",
+      "image_path": null,
+      "lens_center": 0.30,
+      "enter_from": "left",
+      "accent_hex": "A3E635"
+    }
+  ]
+}
