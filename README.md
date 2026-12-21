@@ -40,7 +40,15 @@ _No skills yet._
 
 Slide structures: grids, timelines, process flows, comparison layouts, diagrams and infographic patterns.
 
-_No skills yet._
+| Skill | What it does | Preview |
+|---|---|---|
+| [ppt-diamond-mask-zoom](skills/layout/ppt-diamond-mask-zoom) | Generate PowerPoint (.pptx) "one photo + one paragraph" slides with a frosted diamond-window mask - a full-bleed photo under a 20%-transparent off-white overlay with 6 staggered 45° diamond cut-outs that show the photo… | 2 slides, see below |
+
+**ppt-diamond-mask-zoom**, slide by slide:
+
+| 1 · Windows right | 2 · Windows left |
+|---|---|
+| [![1 · Windows right](skills/layout/ppt-diamond-mask-zoom/assets/preview/1-windows-right.jpg)](skills/layout/ppt-diamond-mask-zoom/assets/preview/1-windows-right.jpg) | [![2 · Windows left](skills/layout/ppt-diamond-mask-zoom/assets/preview/2-windows-left.jpg)](skills/layout/ppt-diamond-mask-zoom/assets/preview/2-windows-left.jpg) |
 
 ### [Charts & Data](skills/charts-data)
 
