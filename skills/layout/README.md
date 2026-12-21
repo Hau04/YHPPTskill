@@ -6,8 +6,15 @@ Slide structures: grids, timelines, process flows, comparison layouts, diagrams 
 
 | Skill | What it does |
 |---|---|
+| [ppt-accordion-cards](ppt-accordion-cards) | Generate a PowerPoint (.pptx) accordion card showcase (卡片收缩展示 / 手风琴卡片) with native Morph (平滑) - a row of 3-6 tall rounded cards starts at equal width (number, title running down the card, small rotated subtitle); each click widens the next card into a detail panel with a big number, horizontal title, subtitle and bullet points while the other cards shrink to slim strips. Cards are colour steps… |
 | [ppt-diamond-mask-zoom](ppt-diamond-mask-zoom) | Generate PowerPoint (.pptx) "one photo + one paragraph" slides with a frosted diamond-window mask - a full-bleed photo under a 20%-transparent off-white overlay with 6 staggered 45° diamond cut-outs that show the photo sharp, title / English label / subtitle / body text on the other side, and a slow native Grow/Shrink (放大/缩小) zoom on the photo (100→112% over 10 s, starts automatically). Use when… |
 | [ppt-rotating-wheel-toc](ppt-rotating-wheel-toc) | Generate a PowerPoint (.pptx) rotating wheel table of contents (旋转转盘目录动画 / 目录页) with native Morph (平滑) - a half wheel rises from the bottom of a dimmed photo backdrop with a frosted "Contents" hub, two photo rings and a fan of translucent sectors, one per section (3-6). One click counter-rotates the rings, blooms the fan out of the hub and flies each section label into its sector; optional focus… |
+
+**ppt-accordion-cards**, slide by slide:
+
+| 1 · Overview | 2 · Card expanded | 3 · Photo cards |
+|---|---|---|
+| [![1 · Overview](ppt-accordion-cards/assets/preview/1-overview.jpg)](ppt-accordion-cards/assets/preview/1-overview.jpg) | [![2 · Card expanded](ppt-accordion-cards/assets/preview/2-card-expanded.jpg)](ppt-accordion-cards/assets/preview/2-card-expanded.jpg) | [![3 · Photo cards](ppt-accordion-cards/assets/preview/3-photo-cards.jpg)](ppt-accordion-cards/assets/preview/3-photo-cards.jpg) |
 
 **ppt-diamond-mask-zoom**, slide by slide:
 

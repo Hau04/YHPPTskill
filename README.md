@@ -63,8 +63,15 @@ Slide structures: grids, timelines, process flows, comparison layouts, diagrams 
 
 | Skill | What it does | Preview |
 |---|---|---|
+| [ppt-accordion-cards](skills/layout/ppt-accordion-cards) | Generate a PowerPoint (.pptx) accordion card showcase (卡片收缩展示 / 手风琴卡片) with native Morph (平滑) - a row of 3-6 tall rounded cards starts at equal width (number, title running down the card, small rotated subtitle); each… | 3 slides, see below |
 | [ppt-diamond-mask-zoom](skills/layout/ppt-diamond-mask-zoom) | Generate PowerPoint (.pptx) "one photo + one paragraph" slides with a frosted diamond-window mask - a full-bleed photo under a 20%-transparent off-white overlay with 6 staggered 45° diamond cut-outs that show the photo… | 2 slides, see below |
 | [ppt-rotating-wheel-toc](skills/layout/ppt-rotating-wheel-toc) | Generate a PowerPoint (.pptx) rotating wheel table of contents (旋转转盘目录动画 / 目录页) with native Morph (平滑) - a half wheel rises from the bottom of a dimmed photo backdrop with a frosted "Contents" hub, two photo rings and… | 3 slides, see below |
+
+**ppt-accordion-cards**, slide by slide:
+
+| 1 · Overview | 2 · Card expanded | 3 · Photo cards |
+|---|---|---|
+| [![1 · Overview](skills/layout/ppt-accordion-cards/assets/preview/1-overview.jpg)](skills/layout/ppt-accordion-cards/assets/preview/1-overview.jpg) | [![2 · Card expanded](skills/layout/ppt-accordion-cards/assets/preview/2-card-expanded.jpg)](skills/layout/ppt-accordion-cards/assets/preview/2-card-expanded.jpg) | [![3 · Photo cards](skills/layout/ppt-accordion-cards/assets/preview/3-photo-cards.jpg)](skills/layout/ppt-accordion-cards/assets/preview/3-photo-cards.jpg) |
 
 **ppt-diamond-mask-zoom**, slide by slide:
 
