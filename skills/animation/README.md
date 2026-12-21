@@ -9,6 +9,7 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | [ppt-3d-popout](ppt-3d-popout) | Generate a PowerPoint (.pptx) deck with the viral "3D pop-out" effect - a PowerPoint-window stage that tilts back in 3D perspective while characters pop out of it, one per slide, with native Morph (平滑) transitions. Use when the user asks for a 3D pop-out PPT, a Morph character/team showcase, a tilting-stage slide deck, or wants to recreate this animation from a video. |
 | [ppt-glass-slide-reveal](ppt-glass-slide-reveal) | Generate a PowerPoint (.pptx) cinematic "glass slide" colour reveal (高级丝滑的玻璃滑动效果) with native Morph (平滑) - a blurred black-and-white photo behind black cinema bars, then one click slides a slanted glass lens (parallelogram) over the subject that shows the same photo sharp and in full colour, exactly aligned with the photo behind it, while the title, subtitle pill, body text and tags slide in… |
 | [ppt-morph-character-intro](ppt-morph-character-intro) | Generate a 2-slide PowerPoint (.pptx) opener with one Morph (平滑) click - slide 1 shows only a big centred logo, slide 2 reveals a collage where the logo glides to the top-left, a torn-paper sunburst panel slides in, a badge, yellow highlight strip and intro text enter on the left, and 1-4 characters (plus small floating copies) fan up from the bottom. Use when the user asks for a Morph… |
+| [ppt-panoramic-carousel](ppt-panoramic-carousel) | Generate a PowerPoint (.pptx) curved panoramic photo carousel (PPT图片太多？这样轮播太高级了 / 弧形全景轮播) with native Morph (平滑) - black top and bottom frames with a concave curve and a soft white glow turn the slide into a curved cinema screen, all photos sit side by side in one long row behind it, and each click glides the row to the next photo while the title, subtitles and frame stay fixed and the caption… |
 
 **ppt-3d-popout**, slide by slide:
 
@@ -27,4 +28,10 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | 1 · Logo only | 2 · Morph reveal |
 |---|---|
 | [![1 · Logo only](ppt-morph-character-intro/assets/preview/1-logo-only.jpg)](ppt-morph-character-intro/assets/preview/1-logo-only.jpg) | [![2 · Morph reveal](ppt-morph-character-intro/assets/preview/2-morph-reveal.jpg)](ppt-morph-character-intro/assets/preview/2-morph-reveal.jpg) |
+
+**ppt-panoramic-carousel**, slide by slide:
+
+| 1 · Curved screen | 2 · Glide to next photo | 3 · Last photo |
+|---|---|---|
+| [![1 · Curved screen](ppt-panoramic-carousel/assets/preview/1-curved-screen.jpg)](ppt-panoramic-carousel/assets/preview/1-curved-screen.jpg) | [![2 · Glide to next photo](ppt-panoramic-carousel/assets/preview/2-glide-to-next-photo.jpg)](ppt-panoramic-carousel/assets/preview/2-glide-to-next-photo.jpg) | [![3 · Last photo](ppt-panoramic-carousel/assets/preview/3-last-photo.jpg)](ppt-panoramic-carousel/assets/preview/3-last-photo.jpg) |
 

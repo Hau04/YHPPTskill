@@ -18,6 +18,7 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | [ppt-3d-popout](skills/animation/ppt-3d-popout) | Generate a PowerPoint (.pptx) deck with the viral "3D pop-out" effect - a PowerPoint-window stage that tilts back in 3D perspective while characters pop out of it, one per slide, with native Morph (平滑) transitions. Use… | 5 slides, see below |
 | [ppt-glass-slide-reveal](skills/animation/ppt-glass-slide-reveal) | Generate a PowerPoint (.pptx) cinematic "glass slide" colour reveal (高级丝滑的玻璃滑动效果) with native Morph (平滑) - a blurred black-and-white photo behind black cinema bars, then one click slides a slanted glass lens… | 3 slides, see below |
 | [ppt-morph-character-intro](skills/animation/ppt-morph-character-intro) | Generate a 2-slide PowerPoint (.pptx) opener with one Morph (平滑) click - slide 1 shows only a big centred logo, slide 2 reveals a collage where the logo glides to the top-left, a torn-paper sunburst panel slides in, a… | 2 slides, see below |
+| [ppt-panoramic-carousel](skills/animation/ppt-panoramic-carousel) | Generate a PowerPoint (.pptx) curved panoramic photo carousel (PPT图片太多？这样轮播太高级了 / 弧形全景轮播) with native Morph (平滑) - black top and bottom frames with a concave curve and a soft white glow turn the slide into a curved… | 3 slides, see below |
 
 **ppt-3d-popout**, slide by slide:
 
@@ -36,6 +37,12 @@ Morph transitions, 3D effects, entrance/exit animations and other motion built w
 | 1 · Logo only | 2 · Morph reveal |
 |---|---|
 | [![1 · Logo only](skills/animation/ppt-morph-character-intro/assets/preview/1-logo-only.jpg)](skills/animation/ppt-morph-character-intro/assets/preview/1-logo-only.jpg) | [![2 · Morph reveal](skills/animation/ppt-morph-character-intro/assets/preview/2-morph-reveal.jpg)](skills/animation/ppt-morph-character-intro/assets/preview/2-morph-reveal.jpg) |
+
+**ppt-panoramic-carousel**, slide by slide:
+
+| 1 · Curved screen | 2 · Glide to next photo | 3 · Last photo |
+|---|---|---|
+| [![1 · Curved screen](skills/animation/ppt-panoramic-carousel/assets/preview/1-curved-screen.jpg)](skills/animation/ppt-panoramic-carousel/assets/preview/1-curved-screen.jpg) | [![2 · Glide to next photo](skills/animation/ppt-panoramic-carousel/assets/preview/2-glide-to-next-photo.jpg)](skills/animation/ppt-panoramic-carousel/assets/preview/2-glide-to-next-photo.jpg) | [![3 · Last photo](skills/animation/ppt-panoramic-carousel/assets/preview/3-last-photo.jpg)](skills/animation/ppt-panoramic-carousel/assets/preview/3-last-photo.jpg) |
 
 ### [Design & Themes](skills/design)
 
